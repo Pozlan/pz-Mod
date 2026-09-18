@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+utils/emoji_pack.json
+.pytest_cache/
