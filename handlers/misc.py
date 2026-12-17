@@ -32,12 +32,12 @@ def _help_kb() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(
         inline_keyboard=[
             [
-                InlineKeyboardButton(text="Moderation", callback_data="help|moderation"),
-                InlineKeyboardButton(text="Admin", callback_data="help|admin"),
+                InlineKeyboardButton(text="Moderation", callback_data="help|moderation", style="primary"),
+                InlineKeyboardButton(text="Admin", callback_data="help|admin", style="primary"),
             ],
             [
-                InlineKeyboardButton(text="XP & Rank", callback_data="help|xp"),
-                InlineKeyboardButton(text="Misc", callback_data="help|misc"),
+                InlineKeyboardButton(text="XP & Rank", callback_data="help|xp", style="primary"),
+                InlineKeyboardButton(text="Misc", callback_data="help|misc", style="primary"),
             ],
         ]
     )

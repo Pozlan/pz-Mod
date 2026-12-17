@@ -15,6 +15,7 @@ from handlers import (
     blocklist,
     captcha,
     config_panel,
+    errors,
     filters as filters_handler,
     greetings,
     message_pipeline,
@@ -40,6 +41,7 @@ def build_dispatcher() -> Dispatcher:
     # whose handler matches an update, so if the catch-all were registered
     # earlier it would swallow every message before /ban, /config etc. got a
     # chance to match.
+    dp.include_router(errors.router)
     dp.include_router(moderation.router)
     dp.include_router(config_panel.router)
     dp.include_router(admin_notes.router)
